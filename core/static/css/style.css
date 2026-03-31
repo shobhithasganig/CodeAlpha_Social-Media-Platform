@@ -1,0 +1,130 @@
+body{
+font-family: Arial, sans-serif;
+background:#eef2f5;
+margin:0;
+}
+
+
+/* navbar */
+
+.navbar{
+background:#1877f2;
+padding:12px;
+text-align:center;
+}
+
+.navbar a{
+color:white;
+margin:12px;
+text-decoration:none;
+font-weight:bold;
+}
+
+
+/* page container */
+
+.container{
+width:500px;
+margin:auto;
+margin-top:20px;
+}
+
+
+/* post card */
+
+.post{
+background:white;
+padding:15px;
+margin-bottom:20px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+
+
+.post img{
+width:100%;
+border-radius:8px;
+margin-top:10px;
+}
+
+
+/* video */
+
+video{
+width:100%;
+margin-top:10px;
+border-radius:8px;
+}
+
+
+/* buttons */
+
+button{
+background:#1877f2;
+color:white;
+border:none;
+padding:6px 12px;
+margin-top:5px;
+cursor:pointer;
+border-radius:5px;
+}
+
+button:hover{
+background:#0f5dc2;
+}
+
+
+/* comment box */
+
+.comment-box{
+display:flex;
+gap:5px;
+margin-top:8px;
+}
+
+.comment-box input{
+flex:1;
+padding:6px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+
+/* profile card */
+
+.profile-card{
+background:white;
+padding:20px;
+margin:auto;
+width:400px;
+margin-top:20px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.08);
+text-align:center;
+}
+
+
+/* search bar */
+
+.search-box{
+text-align:center;
+margin:15px;
+}
+
+.search-box input{
+padding:6px;
+width:200px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+.post p{
+margin:6px 0;
+}
+
+.comment{
+background:#f5f7fa;
+padding:5px;
+border-radius:5px;
+margin-top:5px;
+}

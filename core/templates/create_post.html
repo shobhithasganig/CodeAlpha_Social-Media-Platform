@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Create Post</title>
+
+</head>
+
+<body>
+
+<h2>Create Post</h2>
+
+<form method="POST" enctype="multipart/form-data">
+
+{% csrf_token %}
+
+<textarea name="content" placeholder="What's on your mind?"></textarea>
+
+<br><br>
+
+<input type="file" name="image">
+
+<br><br>
+
+<input type="file" name="video">
+
+<br><br>
+
+<button type="submit">Post</button>
+
+</form>
+
+<a href="/">Back to Feed</a>
+
+</body>
+
+</html>
